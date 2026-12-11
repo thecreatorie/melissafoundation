@@ -9,7 +9,7 @@ Dedicated in loving memory of Jamilla (Elizabeth) Deville.
 | Page | File |
 | --- | --- |
 | Home | `index.html` |
-| Blog — Miracle Mind Sound Bath; What is Cancer? | `blog.html` |
+| Blog — What is Cancer? | `blog.html` |
 | Resources — books, doctors, naturopaths | `resources.html` |
 | Events — January sound baths with Melissa, April 4 charity art sale | `events.html` |
 | Recipes — Juices | `recipes.html` |
